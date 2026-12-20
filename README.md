@@ -13,6 +13,8 @@ Direkte Another-MVG-Sensoren werden nicht angeboten: Tessera benötigt für dies
 
 Die Verkehrsmittel-Symbole werden standardmäßig aus den Abfahrten erkannt. In den Kacheloptionen kannst du stattdessen mehrere Verkehrsmittel auswählen; eine leere Auswahl aktiviert wieder die automatische Erkennung. Kleine Kacheln passen die Darstellung an den verfügbaren Platz an. Verspätungen erscheinen vor der erwarteten Zeit. Abgesagte Fahrten werden als solche angezeigt. Überlange Ziele laufen in der Laufschrift. Eine 1×1-Kachel zeigt oben Linie und Abfahrt und unten Ziel/Gleis über die volle Breite; der Stationsname entfällt dort. In ein- und zweispaltigen Kacheln wird das Gleis direkt hinter dem Ziel in eckigen Klammern ergänzt (Zahlen mit `Gl.`-Präfix, z. B. `[Gl.2]`, sonst z. B. `[Bus]`). Einspaltige Kacheln zeigen Linie, Abfahrt und danach Ziel/Gleis. Fahrten mit gleicher Linie, erwarteter Zeit, Verspätung, Gleis und Status werden in der Kachel zusammengefasst; unterschiedliche Ziele erscheinen gemeinsam, getrennt durch „ / “. Das Home-Assistant-Template muss dafür nicht geändert werden.
 
+**Hintergrundfarbe:** In den Kacheloptionen lässt sich die Hintergrundfarbe je Kachel auswählen. Die Auswahl verwendet Tesseras Standardfarbpalette und passt sich dem hellen bzw. dunklen Design an. „Standard“ behält die bisherige Darstellung bei. Die Kopfzeile und Linienfarben bleiben unverändert. Ab Plugin-Version 0.1.38 ist dafür Tessera Plugin API 0.26 oder neuer erforderlich.
+
 ## Template-Sensor
 
 Ersetze `sensor.another_mvg_departures` überall im Beispiel durch die Entity-ID deines Another-MVG-Sensors. Wenn in deiner `configuration.yaml` bereits ein Abschnitt `template:` existiert, füge den Eintrag darunter ein, statt einen zweiten `template:`-Abschnitt anzulegen.

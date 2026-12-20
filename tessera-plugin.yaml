@@ -1,7 +1,7 @@
 # Reads departures from a flattened Home Assistant template sensor.
 id: mvg_departures
-version: 0.1.37
-api: "0.15"
+version: 0.1.38
+api: "0.26"
 icon: bus
 maintainer: mucFlorianH
 license: MIT
@@ -43,3 +43,18 @@ tiles:
           - { value: u_bahn, label: mode_u_bahn }
           - { value: s_bahn, label: mode_s_bahn }
           - { value: tram, label: mode_tram }
+      - id: background_color
+        kind: choice
+        default: auto
+        label: background_color
+        choices:
+          - { value: auto, label: background_auto }
+          - { value: red, label: background_red }
+          - { value: orange, label: background_orange }
+          - { value: yellow, label: background_yellow }
+          - { value: green, label: background_green }
+          - { value: mint, label: background_mint }
+          - { value: blue, label: background_blue }
+          - { value: purple, label: background_purple }
+          - { value: pink, label: background_pink }
+          - { value: gray, label: background_gray }

@@ -13,6 +13,17 @@
     "mode_bus": "Bus",
     "mode_u_bahn": "U-Bahn",
     "mode_s_bahn": "S-Bahn",
-    "mode_tram": "Tram"
+    "mode_tram": "Tram",
+    "background_color": "Background colour",
+    "background_auto": "Default",
+    "background_red": "Red",
+    "background_orange": "Orange",
+    "background_yellow": "Yellow",
+    "background_green": "Green",
+    "background_mint": "Mint",
+    "background_blue": "Blue",
+    "background_purple": "Purple",
+    "background_pink": "Pink",
+    "background_gray": "Gray"
   }
 }

@@ -51,11 +51,27 @@ static std::string destination_with_track(const Departure &d) {
   return d.destination + " [" + track + "]";
 }
 
+// Use Tessera's own theme-aware card palette, not fixed RGB values.
+static tessera::CardColor background_color(const char *value) {
+  const std::string color = value ? value : "";
+  if (color == "red") return tessera::CardColor::RED;
+  if (color == "orange") return tessera::CardColor::ORANGE;
+  if (color == "yellow") return tessera::CardColor::YELLOW;
+  if (color == "green") return tessera::CardColor::GREEN;
+  if (color == "mint") return tessera::CardColor::MINT;
+  if (color == "blue") return tessera::CardColor::BLUE;
+  if (color == "purple") return tessera::CardColor::PURPLE;
+  if (color == "pink") return tessera::CardColor::PINK;
+  if (color == "gray") return tessera::CardColor::GRAY;
+  return tessera::CardColor::NONE;
+}
+
 class NextDepartureTile : public tessera::Tile {
  public:
   explicit NextDepartureTile(const tessera::Plugin *) {}
 
   void create(const tessera::TileContext &c) override {
+    ui::set_card_color(background_color(c.options["background_color"] | "auto"));
     custom_name_ = c.name ? c.name : "";
     tile_width_ = c.width;
     lv_obj_t *tile = lv_obj_get_parent(c.parent);

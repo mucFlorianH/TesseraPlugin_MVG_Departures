@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.38 - 2026-12-20
+- Add a per-tile background colour option using Tessera's own light/dark card palette (Plugin API 0.26 or newer).
+- Keep the existing default appearance, table heading, and transport colours unchanged.
+
 ## 0.1.37 - 2026-11-08
 - Restore destination text rendering by preserving label dimensions and setting text before enabling marquee mode.
 
